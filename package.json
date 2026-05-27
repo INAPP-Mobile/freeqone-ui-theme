@@ -1,0 +1,16 @@
+{
+  "name": "@freeqone/ui-theme",
+  "version": "1.0.0",
+  "description": "Shared theme CSS and components for FreeQ.One tools",
+  "main": "globals.css",
+  "exports": {
+    "./globals.css": "./globals.css",
+    "./ThemeToggle": "./ThemeToggle.tsx"
+  },
+  "peerDependencies": {
+    "react": "^19 || ^18",
+    "react-dom": "^19 || ^18"
+  },
+  "license": "MIT",
+  "private": false
+}
