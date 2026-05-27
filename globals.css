@@ -122,17 +122,36 @@ body {
 }
 
 [data-theme="light"] .text-gray-400 {
+  color: #cbd5e1;
+}
+
+[data-theme="light"] .bg-gray-800 .text-gray-400,
+[data-theme="light"] .bg-gray-800\/50 .text-gray-400 {
   color: #6b7280;
 }
 
 [data-theme="light"] h1,
-[data-theme="light"] h2,
 [data-theme="light"] .text-3xl,
 [data-theme="light"] .text-2xl,
 [data-theme="light"] .text-xl,
 [data-theme="light"] .text-lg,
 [data-theme="light"] .font-bold,
 [data-theme="light"] .font-semibold {
+  color: #f9fafb;
+}
+
+[data-theme="light"] h2 {
+  color: #f9fafb;
+}
+
+[data-theme="light"] .bg-gray-800 h1,
+[data-theme="light"] .bg-gray-800 h2,
+[data-theme="light"] .bg-gray-800 h3,
+[data-theme="light"] .bg-gray-800\/50 h1,
+[data-theme="light"] .bg-gray-800\/50 h2,
+[data-theme="light"] .bg-gray-800\/50 h3,
+[data-theme="light"] .bg-gray-800 .text-sm.font-medium,
+[data-theme="light"] .bg-gray-800\/50 .text-sm.font-medium {
   color: #1f2937;
 }
 
