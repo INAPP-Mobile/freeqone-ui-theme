@@ -14,8 +14,8 @@
   --bg-primary: #f9fafb;
   --bg-secondary: #ffffff;
   --bg-card: #ffffff;
-  --text-primary: #111827;
-  --text-secondary: #6b7280;
+  --text-primary: #f9fafb;
+  --text-secondary: #cbd5e1;
   --border-color: #e5e7eb;
   --input-bg: #ffffff;
 }
@@ -26,26 +26,54 @@ body {
 }
 
 [data-theme="light"] body {
-  color: #1f2937;
+  color: #f9fafb;
 }
 
 [data-theme="light"] .bg-gray-900 {
   background: transparent;
 }
 
-[data-theme="light"] .bg-gray-800 {
+[data-theme="light"] .bg-gray-800,
+[data-theme="light"] .bg-gray-800\/50 {
   background: rgba(255,255,255,0.95);
   box-shadow: 0 2px 12px rgba(0,0,0,0.08);
   border-color: rgba(255,255,255,0.3);
+  color: #1f2937;
 }
 
-[data-theme="light"] .bg-gray-800\/50 {
-  background: rgba(255,255,255,0.85);
+[data-theme="light"] .bg-gray-800 h1,
+[data-theme="light"] .bg-gray-800 h2,
+[data-theme="light"] .bg-gray-800 h3,
+[data-theme="light"] .bg-gray-800 label,
+[data-theme="light"] .bg-gray-800\/50 h1,
+[data-theme="light"] .bg-gray-800\/50 h2,
+[data-theme="light"] .bg-gray-800\/50 h3,
+[data-theme="light"] .bg-gray-800\/50 label,
+[data-theme="light"] pre {
+  color: #1f2937;
+}
+
+[data-theme="light"] .text-xs.text-gray-500 {
+  color: #6b7280 !important;
+}
+
+[data-theme="light"] .text-sm.text-gray-500 {
+  color: #6b7280 !important;
+}
+
+[data-theme="light"] section p,
+[data-theme="light"] section li {
+  color: #374151;
+}
+
+[data-theme="light"] .text-gray-400.text-xs a {
+  color: #2563eb;
 }
 
 [data-theme="light"] .bg-gray-700 {
   background: #e5e7eb;
-  color: #374151;
+  color: #1f2937;
+  border-color: #d1d5db;
 }
 
 [data-theme="light"] .hover\:bg-gray-600:hover {
@@ -81,6 +109,10 @@ body {
   color: #fff;
 }
 
+[data-theme="light"] .bg-blue-600 .text-white {
+  color: #fff;
+}
+
 [data-theme="light"] .text-white {
   color: #1f2937;
 }
@@ -91,6 +123,17 @@ body {
 
 [data-theme="light"] .text-gray-400 {
   color: #6b7280;
+}
+
+[data-theme="light"] h1,
+[data-theme="light"] h2,
+[data-theme="light"] .text-3xl,
+[data-theme="light"] .text-2xl,
+[data-theme="light"] .text-xl,
+[data-theme="light"] .text-lg,
+[data-theme="light"] .font-bold,
+[data-theme="light"] .font-semibold {
+  color: #1f2937;
 }
 
 [data-theme="light"] .text-gray-500 {
